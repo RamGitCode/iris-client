@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+iris:
+  url: https://example-iris.local/api/assets
+  api-key: REPLACE_WITH_API_KEY
+  bearer-token: REPLACE_WITH_JWT_TOKEN
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
